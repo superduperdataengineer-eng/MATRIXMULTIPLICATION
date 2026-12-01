@@ -1,0 +1,8 @@
+<RCC><qresource prefix="/source">
+<file>algorithms/brute_force.h</file>
+<file>algorithms/naive_recursive.h</file>
+<file>algorithms/strassen_padded.h</file>
+<file>algorithms/strassen_no_padding.h</file>
+<file>algorithms/common.h</file>
+<file>matrix_algorithms.h</file>
+</qresource></RCC>
